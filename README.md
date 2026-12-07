@@ -115,9 +115,3 @@ cd spring-ip-gatekeeper
 
 * **Portal de Usuario:** [http://localhost:8080/](http://localhost:8080/)
 * **Consola de Administración:** [http://localhost:8080/admin](http://localhost:8080/admin) *(Solo visible desde IPs autorizadas para admin)*
-
----
-
-## Licencia
-
-Este proyecto está bajo la Licencia MIT.
