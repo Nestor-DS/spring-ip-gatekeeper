@@ -1,4 +1,4 @@
-# 🛡️ Spring IP Gatekeeper
+# Spring IP Gatekeeper
 
 Zero-Trust IP Whitelist & Security Gateway desarrollado con **Spring Boot (Java 8)** y **Clean Architecture**.
 
@@ -6,7 +6,7 @@ Provee filtrado de seguridad por lista blanca de direcciones IP (estáticas y di
 
 ---
 
-## 🚀 Características Principales
+## Características Principales
 
 1. **Clean Architecture & Clean Code:**
    * **Domain:** Reglas de negocio puras, modelos y contratos de puertos (`IpAccessValidatorPort`, `IpManagementPort`, `TokenProviderPort`, `RateLimiterPort`, `UserRepositoryPort`).
@@ -41,7 +41,7 @@ Provee filtrado de seguridad por lista blanca de direcciones IP (estáticas y di
 
 ---
 
-## 🛠️ Tecnologías Empleadas
+## Tecnologías Empleadas
 
 * **Java:** 8 (1.8)
 * **Framework:** Spring Boot 2.7.18
@@ -102,7 +102,7 @@ cd spring-ip-gatekeeper
 
 ---
 
-## 🧪 Credenciales Demo de Prueba
+## Credenciales Demo de Prueba
 
 | Usuario | Contraseña | Roles |
 | :--- | :--- | :--- |
@@ -111,13 +111,13 @@ cd spring-ip-gatekeeper
 
 ---
 
-## 🌐 URLs de Acceso
+##  URLs de Acceso
 
 * **Portal de Usuario:** [http://localhost:8080/](http://localhost:8080/)
 * **Consola de Administración:** [http://localhost:8080/admin](http://localhost:8080/admin) *(Solo visible desde IPs autorizadas para admin)*
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT.
