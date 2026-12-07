@@ -53,7 +53,7 @@ Provee filtrado de seguridad por lista blanca de direcciones IP (estáticas y di
 
 ---
 
-## ⚙️ Configuración (`application.properties`)
+## Configuración (`application.properties`)
 
 ```properties
 server.port=8080
@@ -83,7 +83,7 @@ security.rate-limit.protected-paths=/api/protected/**,/api/greeting/**
 
 ---
 
-## 📦 Ejecución del Proyecto
+## Ejecución del Proyecto
 
 ### Requisitos
 * JDK 8 (o superior configurado con compatibilidad 1.8)
