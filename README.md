@@ -70,7 +70,7 @@ security.admin.path-pattern=/admin/**,/api/admin/**
 security.admin.access-request-cooldown-minutes=5
 
 # 3. JWT
-security.jwt.secret=MiClaveSecretaSuperSeguraParaGroogy2026ConMasDe32Caracteres!
+security.jwt.secret=password
 security.jwt.expiration-ms=3600000
 
 # 4. Rate Limiting
